@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Phase | B. Trusted profiles |
+| Phase | P1: Mobile MVP, marketing site and admin |
 | Previous milestone here | M1 |
 | Read | In `docs/requirements/`: `USER_ROLES_AND_PERMISSIONS` §4; `USER_FLOWS` UF-02 |
 

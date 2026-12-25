@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Phase | A. Foundation |
+| Phase | P1: Mobile MVP, marketing site and admin |
 | Previous milestone here | Setup (`docs/SETUP.md`) |
 | Read | In `docs/requirements/`: `PROJECT_VISION` |
 
