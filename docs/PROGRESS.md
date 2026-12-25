@@ -4,18 +4,17 @@ Update this file at the end of every slice.
 
 ## Done
 
-Nothing yet.
+- **Setup:** project created with T3, checks and CI configured, `health` router proven against the Go API
 
 ## Next
 
 The marketing site needs no API, so this can all start now:
 
-1. **Setup:** follow `docs/SETUP.md`
-2. **S1.1.4** Translation files and right-to-left-ready layout
-3. **S8.5.1** Landing page
-4. **S8.5.2** About, How it works, Safety, FAQ
-5. **S8.5.4** Privacy policy and terms pages, drafts until the lawyer approves; needed by week 6
-6. **S8.5.5** Cookie and analytics consent banner
+1. **S1.1.4** Translation files and right-to-left-ready layout
+2. **S8.5.1** Landing page
+3. **S8.5.2** About, How it works, Safety, FAQ
+4. **S8.5.4** Privacy policy and terms pages, drafts until the lawyer approves; needed by week 6
+5. **S8.5.5** Cookie and analytics consent banner
 
 ## Waiting
 

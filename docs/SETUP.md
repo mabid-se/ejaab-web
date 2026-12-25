@@ -6,13 +6,13 @@ One-time setup, before the first slice. No spec is needed for this.
 
 The tool may refuse a folder that already has files, so create it in a temporary folder and move it in:
 
-1. In `projects/`, run: `bunx create-t3-app@latest ejaab-web-new --CI --appRouter --trpc --tailwind --eslint --import-alias "@/" --noGit`. No database or login option: the Go API handles both.
-2. Move everything into `ejaab-web` **except** `.git`, `node_modules`, `AGENTS.md` and `CLAUDE.md`. Keep the ones already in `ejaab-web`.
+1. In `projects/`, run: `bunx create-t3-app@latest ejaab-web-new --CI --appRouter --trpc --tailwind --eslint --noGit`. No database or login option: the Go API handles both. Don't add `--import-alias`: it crashes version 7.40.0. Replace `~/` with `@/` in `src` and `tsconfig.json` instead.
+2. Move everything into `ejaab-web` **except** `.git`, `.env`, `node_modules`, `AGENTS.md` and `CLAUDE.md`. Keep the ones already in `ejaab-web`.
 3. Delete the temporary folder, then run `bun install` in `ejaab-web`.
 
 ## 2. Configure
 
-- Next.js: T3 installs version 15, so upgrade to the latest with `bunx @next/codemod@latest upgrade` while the project is still empty.
+- Next.js: T3 installs version 15, so upgrade to the latest while the project is still empty: `bun add next@latest` and `bun add -d eslint-config-next@latest`. The upgrade codemod crashes under `bunx`. Version 16 has no `next lint`, so `lint` runs `eslint .`.
 - `tsconfig.json`: strict mode, and `@/*` pointing to `./src/*`.
 - ESLint: the relative-import rule from `docs/STANDARDS.md` §2, plus `no-nested-ternary`. Change the starter files to match.
 - Prettier, Vitest with Testing Library, and shadcn/ui.
@@ -31,7 +31,7 @@ It will run on Cloudflare (DEC-170). Before using a new Next.js feature, check t
 
 ## Done when
 
-- [ ] `bun run dev` works on port 3000.
-- [ ] Lint, typecheck, test and build pass.
-- [ ] A relative import makes lint fail.
-- [ ] The health router returns `ok` with the API running, and a clear error when it is stopped.
+- [x] `bun run dev` works on port 3000.
+- [x] Lint, typecheck, test and build pass.
+- [x] A relative import makes lint fail.
+- [x] The health router returns `ok` with the API running, and a clear error when it is stopped.
