@@ -2,19 +2,23 @@
 
 | | |
 |---|---|
-| Phase | E. User web app |
+| Phase | P2: User web app |
 | Previous milestone here | M11 |
 | Read | In `docs/requirements/`: `CHAT_AND_MODERATION`; `docs/STANDARDS.md` §3 |
 
-**Goal:** two connected users can chat in the browser as they do on mobile.
+**Goal (all projects together):** a web user and a mobile user can chat with each other in real time.
 
 ## Slices in build order
 
-> These are features, not slices. Before starting, the owner splits them into slices in `DELIVERY_PLAN.md`.
+**1. Chat in the browser**
+- S12.1.1 Safe browser login for the chat WebSocket (DEC-190). _(needs `ejaab-api`)_ [F12.1: DEC-064]
+- S12.1.2 Text chat with sender labels, receipts, typing and online (DEC-046, DEC-063). [F12.1: DEC-064]
+- S12.1.3 Images, edit and archive (DEC-018, DEC-074, DEC-075). [F12.1: DEC-064]
+- S12.1.4 Wali view, and hidden, deactivated or deleted profiles (DEC-036, DEC-061). [F12.1: DEC-064]
 
-**1. Chat**
-- F12.1 Real-time chat in the browser (WebSockets), images with moderation, presence, edit, archive, wali view.
-- F12.2 Web notifications by email and browser notifications.
+**2. Web notifications**
+- S12.2.1 Email notifications. _(needs `ejaab-api`)_ [F12.2: DEC-183]
+- S12.2.2 Browser notifications. _(needs `ejaab-api`)_ [F12.2: DEC-183]
 
 ## Main rules
 
@@ -27,4 +31,4 @@ Same as mobile M6.
 
 ## Open points
 
-- **How the browser proves who it is to the WebSocket** is decided in this milestone's first spec.
+- **How the browser proves who it is to the WebSocket** is decided in the S12.1.1 spec.

@@ -2,20 +2,27 @@
 
 | | |
 |---|---|
-| Phase | E. User web app |
+| Phase | P2: User web app |
 | Previous milestone here | M12 |
 | Read | In `docs/requirements/`: `SECURITY_AND_COMPLIANCE`, `PRIVACY_AND_VISIBILITY` §1, §2 |
 
-**Goal:** the full user web app is live and as safe as a browser allows.
+**Goal (all projects together):** the full web app is live with the same features as mobile.
 
 ## Slices in build order
 
-> These are features, not slices. Before starting, the owner splits them into slices in `DELIVERY_PLAN.md`.
+**1. Web safety**
+- S13.1.1 Report users and messages; appeal (DEC-079). [F13.1]
+- S13.1.2 Deactivate, delete and restore the account (DEC-061, DEC-080, DEC-082). [F13.1]
+- S13.1.3 New-device alerts and active sessions (DEC-107). [F13.1]
 
-**1. Launch**
-- F13.1 Web safety: reporting, blocking, account deletion and restore, session management.
-- F13.2 Web photo choice, viewer watermark and focus blur (DEC-183) and policy updates.
-- F13.3 Cross-browser and mobile-browser testing; launch at ejaab.app.
+**2. Photos on the web**
+- S13.2.1 Candidate's choice: clear photos on the web, or mobile app only. _(needs `ejaab-api`; also in `ejaab-mobile`)_ [F13.2: DEC-183]
+- S13.2.2 Viewer watermark, and blur when the window loses focus. _(needs `ejaab-api`)_ [F13.2: DEC-183]
+- S13.2.3 Update the privacy policy for the web app. [F13.2: DEC-183]
+
+**3. Launch**
+- S13.3.1 Test on desktop and mobile browsers. [F13.3]
+- S13.3.2 Release the web app at ejaab.app. [F13.3]
 
 ## Main rules
 
