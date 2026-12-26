@@ -10,21 +10,21 @@
 
 ## Slices in build order
 
-**1. Pages (no API needed; start right after S1.1.4)**
-- S8.5.1 Landing page with app store download links. [F8.5: DEC-168]
-- S8.5.2 About, How it works, Safety, FAQ pages. [F8.5: DEC-168]
+**1. Pages (no API needed; start right after M1-04)**
+- M8-12 Landing page: Landing page with app store download links. [F8.5: DEC-168]
+- M8-13 Information pages: About, How it works, Safety, FAQ pages. [F8.5: DEC-168]
 
 **2. Legal (publish by week 6)**
-- S8.2.1 Write the privacy policy and terms, including scanning, retention and tracking disclosures. [F8.2]
-- S8.5.4 Pages that show the privacy policy and terms from S8.2.1 (needed for store submission; publish by week 6 for the test build). [F8.5: DEC-168]
-- S8.5.5 Cookie/analytics consent banner for all visitors (DEC-181). [F8.5: DEC-168]
+- M8-03 Privacy policy and terms: Write the privacy policy and terms, including scanning, retention and tracking disclosures. [F8.2]
+- M8-15 Policy pages: Pages that show the privacy policy and terms from M8-03 (needed for store submission; publish by week 6 for the test build). [F8.5: DEC-168]
+- M8-16 Cookie consent banner: Cookie/analytics consent banner for all visitors (DEC-181). [F8.5: DEC-168]
 
 **3. Contact and test**
-- S8.5.3 Contact page with form (sent by email via Brevo). _(needs `ejaab-api`)_ [F8.5: DEC-168]
-- S8.1.1 End-to-end test run against all acceptance criteria. _(needs `ejaab-api`; also in `ejaab-mobile`, `ejaab-admin`)_ [F8.1]
+- M8-14 Contact form: Contact page with form (sent by email via Brevo). _(needs `ejaab-api`)_ [F8.5: DEC-168]
+- M8-01 End-to-end tests: End-to-end test run against all acceptance criteria. _(needs `ejaab-api`; also in `ejaab-mobile`, `ejaab-admin`)_ [F8.1]
 
 **4. Release**
-- S8.4.4 Deploy the website and the admin dashboard to Cloudflare (DEC-170). _(also in `ejaab-admin`)_ [F8.4]
+- M8-10 Cloudflare deployment: Deploy the website and the admin dashboard to Cloudflare (DEC-170). _(also in `ejaab-admin`)_ [F8.4]
 
 ## Main rules
 
@@ -40,7 +40,7 @@ Every AC that applies to the website, plus NFR-082.
 ## Owner needs to provide
 
 - Lawyer review of the privacy policy and terms
-- Store download links: S8.5.1
+- Store download links: M8-12
 
 ## Open points
 

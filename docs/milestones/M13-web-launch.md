@@ -11,18 +11,18 @@
 ## Slices in build order
 
 **1. Web safety**
-- S13.1.1 Report users and messages; appeal (DEC-079). [F13.1]
-- S13.1.2 Deactivate, delete and restore the account (DEC-061, DEC-080, DEC-082). [F13.1]
-- S13.1.3 New-device alerts and active sessions (DEC-107). [F13.1]
+- M13-01 Web reports and appeals: Report users and messages; appeal (DEC-079). [F13.1]
+- M13-02 Web account deletion: Deactivate, delete and restore the account (DEC-061, DEC-080, DEC-082). [F13.1]
+- M13-03 Web alerts and sessions: New-device alerts and active sessions (DEC-107). [F13.1]
 
 **2. Photos on the web**
-- S13.2.1 Candidate's choice: clear photos on the web, or mobile app only. _(needs `ejaab-api`; also in `ejaab-mobile`)_ [F13.2: DEC-183]
-- S13.2.2 Viewer watermark, and blur when the window loses focus. _(needs `ejaab-api`)_ [F13.2: DEC-183]
-- S13.2.3 Update the privacy policy for the web app. [F13.2: DEC-183]
+- M13-04 Web photo choice: Candidate's choice: clear photos on the web, or mobile app only. _(needs `ejaab-api`; also in `ejaab-mobile`)_ [F13.2: DEC-183]
+- M13-05 Photo watermark and blur: Viewer watermark, and blur when the window loses focus. _(needs `ejaab-api`)_ [F13.2: DEC-183]
+- M13-06 Web privacy policy: Update the privacy policy for the web app. [F13.2: DEC-183]
 
 **3. Launch**
-- S13.3.1 Test on desktop and mobile browsers. [F13.3]
-- S13.3.2 Release the web app at ejaab.app. [F13.3]
+- M13-07 Browser testing: Test on desktop and mobile browsers. [F13.3]
+- M13-08 Web app release: Release the web app at ejaab.app. [F13.3]
 
 ## Main rules
 

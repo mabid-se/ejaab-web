@@ -11,7 +11,7 @@
 ## Slices in build order
 
 **1. Representative with several candidates**
-- S15.1.2 Profile switcher. _(also in `ejaab-mobile`)_ [F15.1: DEC-051]
+- M15-02 Profile switcher. _(also in `ejaab-mobile`)_ [F15.1: DEC-051]
 
 ## Main rules
 

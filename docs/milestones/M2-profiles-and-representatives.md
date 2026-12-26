@@ -11,7 +11,7 @@
 ## Slices in build order
 
 **1. Consent link**
-- S2.6.3 Candidate consent link by email or share sheet, opening the app or a store-download page; consent screen with live selfie (DEC-048, DEC-108, DEC-176). An officer matches the selfie to the ID in M3. _(needs `ejaab-api`; also in `ejaab-mobile`)_ [F2.6: DEC-046 to DEC-050]
+- M2-19 Candidate consent link: Candidate consent link by email or share sheet, opening the app or a store-download page; consent screen with live selfie (DEC-048, DEC-108, DEC-176). An officer matches the selfie to the ID in M3. _(needs `ejaab-api`; also in `ejaab-mobile`)_ [F2.6: DEC-046 to DEC-050]
 
 ## Main rules
 

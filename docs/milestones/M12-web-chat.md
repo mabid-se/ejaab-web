@@ -11,14 +11,14 @@
 ## Slices in build order
 
 **1. Chat in the browser**
-- S12.1.1 Safe browser login for the chat WebSocket (DEC-190). _(needs `ejaab-api`)_ [F12.1: DEC-064]
-- S12.1.2 Text chat with sender labels, receipts, typing and online (DEC-046, DEC-063). [F12.1: DEC-064]
-- S12.1.3 Images, edit and archive (DEC-018, DEC-074, DEC-075). [F12.1: DEC-064]
-- S12.1.4 Wali view, and hidden, deactivated or deleted profiles (DEC-036, DEC-061). [F12.1: DEC-064]
+- M12-01 Chat WebSocket login: Safe browser login for the chat WebSocket (DEC-190). _(needs `ejaab-api`)_ [F12.1: DEC-064]
+- M12-02 Web text chat: Text chat with sender labels, receipts, typing and online (DEC-046, DEC-063). [F12.1: DEC-064]
+- M12-03 Web images and archive: Images, edit and archive (DEC-018, DEC-074, DEC-075). [F12.1: DEC-064]
+- M12-04 Web wali view: Wali view, and hidden, deactivated or deleted profiles (DEC-036, DEC-061). [F12.1: DEC-064]
 
 **2. Web notifications**
-- S12.2.1 Email notifications. _(needs `ejaab-api`)_ [F12.2: DEC-183]
-- S12.2.2 Browser notifications. _(needs `ejaab-api`)_ [F12.2: DEC-183]
+- M12-05 Email notifications. _(needs `ejaab-api`)_ [F12.2: DEC-183]
+- M12-06 Browser notifications. _(needs `ejaab-api`)_ [F12.2: DEC-183]
 
 ## Main rules
 
@@ -31,4 +31,4 @@ Same as mobile M6.
 
 ## Open points
 
-- **How the browser proves who it is to the WebSocket** is decided in the S12.1.1 spec.
+- **How the browser proves who it is to the WebSocket** is decided in the M12-01 spec.

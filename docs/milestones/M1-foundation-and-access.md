@@ -11,7 +11,7 @@
 ## Slices in build order
 
 **1. Start now (no API needed)**
-- S1.1.4 Translation files for all text and right-to-left-ready layout (DEC-125). _(also in `ejaab-mobile`, `ejaab-admin`)_ [F1.1]
+- M1-04 Translation files: Translation files for all text and right-to-left-ready layout (DEC-125). _(also in `ejaab-mobile`, `ejaab-admin`)_ [F1.1]
 
 ## Main rules
 

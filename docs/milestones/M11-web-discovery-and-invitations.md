@@ -11,14 +11,14 @@
 ## Slices in build order
 
 **1. Discovery on the web**
-- S11.1.1 Search, blurred cards and profile view (DEC-053, DEC-054). [F11.1]
-- S11.1.2 Daily recommendations with explanations, Close matches and "Not interested" (DEC-100, DEC-185, DEC-059). [F11.1]
-- S11.1.3 Shortlist (DEC-046). [F11.1]
+- M11-01 Web search and profiles: Search, blurred cards and profile view (DEC-053, DEC-054). [F11.1]
+- M11-02 Web recommendations: Daily recommendations with explanations, Close matches and "Not interested" (DEC-100, DEC-185, DEC-059). [F11.1]
+- M11-03 Web shortlist: Shortlist (DEC-046). [F11.1]
 
 **2. Invitations on the web**
-- S11.2.1 Send with note and daily limit (DEC-055, DEC-058). [F11.2]
-- S11.2.2 Accept, reject, withdraw and history (DEC-046, DEC-015, DEC-017). [F11.2]
-- S11.2.3 End connection, block, hide and Found my match (DEC-057, DEC-016, DEC-059). [F11.2]
+- M11-04 Web send invitation: Send with note and daily limit (DEC-055, DEC-058). [F11.2]
+- M11-05 Web invitation responses: Accept, reject, withdraw and history (DEC-046, DEC-015, DEC-017). [F11.2]
+- M11-06 Web ending and blocking: End connection, block, hide and Found my match (DEC-057, DEC-016, DEC-059). [F11.2]
 
 ## Main rules
 
@@ -32,4 +32,4 @@ Same as mobile M4 and M5.
 
 ## Open points
 
-- **Clear photos on the web** depend on the photo choice in S13.2.1. Until then, every photo here stays blurred.
+- **Clear photos on the web** depend on the photo choice in M13-04. Until then, every photo here stays blurred.

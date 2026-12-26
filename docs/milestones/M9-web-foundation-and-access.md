@@ -11,16 +11,16 @@
 ## Slices in build order
 
 **1. Web app shell**
-- S9.1.1 Logged-in app area with layout and navigation, beside the marketing pages. [F9.1]
+- M9-01 Web app shell: Logged-in app area with layout and navigation, beside the marketing pages. [F9.1]
 
 **2. Web login**
-- S9.2.1 Email code login, with tokens in secure cookies. [F9.2: DEC-106]
-- S9.2.2 Google and Apple login in the browser. _(needs `ejaab-api`)_ [F9.2: DEC-106]
-- S9.2.3 Sign-up steps: account type, gender, date of birth, country, analytics consent (DEC-068, DEC-174, DEC-181). [F9.2: DEC-106]
-- S9.2.4 Session refresh and logout. [F9.2: DEC-106]
+- M9-02 Web email login: Email code login, with tokens in secure cookies. [F9.2: DEC-106]
+- M9-03 Web Google and Apple: Google and Apple login in the browser. _(needs `ejaab-api`)_ [F9.2: DEC-106]
+- M9-04 Web sign-up steps: Sign-up steps: account type, gender, date of birth, country, analytics consent (DEC-068, DEC-174, DEC-181). [F9.2: DEC-106]
+- M9-05 Web sessions and logout: Session refresh and logout. [F9.2: DEC-106]
 
 **3. Guest tracking**
-- S9.3.1 Record website visitor activity, only after consent (DEC-181). _(needs `ejaab-api`)_ [F9.3: DEC-128]
+- M9-06 Guest tracking: Record website visitor activity, only after consent (DEC-181). _(needs `ejaab-api`)_ [F9.3: DEC-128]
 
 ## Main rules
 
@@ -35,4 +35,4 @@ Same login rules as mobile M1.
 ## Owner needs to provide
 
 - Go-ahead to start P2, after the mobile launch
-- Google and Apple web login setup: S9.2.2
+- Google and Apple web login setup: M9-03

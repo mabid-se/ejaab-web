@@ -11,7 +11,7 @@
 ## Slices in build order
 
 **1. Legal**
-- S16.1.2 Update the privacy policy, terms and consent wording for the market. _(also in `ejaab-mobile`)_ [F16.1]
+- M16-02 Market policy wording: Update the privacy policy, terms and consent wording for the market. _(also in `ejaab-mobile`)_ [F16.1]
 
 ## Main rules
 
@@ -25,4 +25,4 @@ AC-PRF-016 with the new country, AC-IDV-002, AC-IDV-003.
 
 ## Owner needs to provide
 
-- Legal check of the market (S16.1.1)
+- Legal check of the market (M16-01)
