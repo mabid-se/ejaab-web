@@ -20,7 +20,7 @@
 - M8-16 Cookie consent banner: Cookie/analytics consent banner for all visitors (DEC-181). [F8.5: DEC-168]
 
 **3. Contact and test**
-- M8-14 Contact form: Contact page with form (sent by email via Brevo). _(needs `ejaab-api`)_ [F8.5: DEC-168]
+- M8-14 Contact form: Contact page with form (sent by email via Resend). _(needs `ejaab-api`)_ [F8.5: DEC-168]
 - M8-01 End-to-end tests: End-to-end test run against all acceptance criteria. _(needs `ejaab-api`; also in `ejaab-mobile`, `ejaab-admin`)_ [F8.1]
 
 **4. Release**
